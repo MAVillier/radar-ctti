@@ -268,7 +268,7 @@ async function load(){
  setStatus("load");
  let rows=null, ok=false;
  try{
-  const lim=state.block==="local"?3000:900;
+  const lim=state.block==="local"?3000:3000;
   if(state.phase==="lic"){
    const g=await sodaFetch(whereFor("lic"),orderFor("lic"),lim);
    let sp=[]; try{ sp=await sodaFetch(whereSpec(),"termini_presentacio_ofertes DESC",200); }catch(e){}
