@@ -18,8 +18,8 @@ UA   = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) radar-tic/1.0"
 NOW  = datetime.now(timezone.utc)
 
 GROUPS = {"301","302","322","324","325","503","513","516","642"} \
-       | {"48"+str(i) for i in range(1,10)} \
-       | {"72"+str(i) for i in range(1,10)} \
+       | {"48"+str(i) for i in range(0,10)} \
+       | {"72"+str(i) for i in range(0,10)} \
        | {"73"+str(i) for i in range(1,5)}
 
 def get(url, timeout=45, tries=3, hdrs=None):
