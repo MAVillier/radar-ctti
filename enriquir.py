@@ -16,8 +16,8 @@ CAP = int(os.environ.get("CAP", "200"))          # màxim d'expedients a enriqui
 PAL = ["#185FA5","#534AB7","#0F6E56","#854F0B","#A32D2D","#5F5E5A"]
 
 GROUPS = {"301","302","322","324","325","503","513","516","642"} \
-       | {"48"+str(i) for i in range(1,10)} \
-       | {"72"+str(i) for i in range(1,10)} \
+       | {"48"+str(i) for i in range(0,10)} \
+       | {"72"+str(i) for i in range(0,10)} \
        | {"73"+str(i) for i in range(1,5)}
 
 def get(url, tries=3, timeout=35):
